@@ -8,11 +8,49 @@ A weed is fundamentally any plant that develops in a spot where it is not requir
 A local farmer is in need of a machine which can help him in increasing his crop production by clearing weeds near his crops.
 |sl.no|project name|electrical component|mechanical components|mechanism |links|
 |-----|-----------|-------------------|--------------------|---------|-----|
-|1|Weed control machine|Hydraulic motor,gearbox,rotor weeder,tiltmeter GPS antenna|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
+|1|Weed control machine|Hydraulic motor,gearbox,rotor weeder,tiltmeter GPS antenna etc.|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
 
 
-# MORE INFORMATION 
-## 1.WEED CONTROL MACHINE
+# MORE INFORMATION:
+ 
+## 1. WEED CONTROL MACHINE
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
 
+### fig.1.1:typical weed control robot
+
+
+***
+
+
+
+
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_gBSjbdIMZNo1Bi9maSQLjXR1BBRPCQO1mA&usqp=CAU)
+
+### fig.1.2:flowchat of weed control robot.
+
+
+
+***
+
+
+
+
+![](https://ars.els-cdn.com/content/image/1-s2.0-S0168169907001688-gr1.jpg)
+
+### fig.1.3:circuit system in weed control robot.
+
+***
+
+# Advantages of Machine weeding
+* Maitains yields.
+* Maintains or reduces cost of weed control.
+* Aerates soil,stimulates crop growth.
+* Reduces pollutions.
+* Breaks soil crust.
+
+# Limitations of Hand weeding
+* Labour intensive and time consuming.
+* High drudgery and stress on labour (bending all the times to remove weeds).
+* It is difficult for the manual labourers  if the soil surface is not moist and loose.
+* Manual weeding is costly if the wages are high.
