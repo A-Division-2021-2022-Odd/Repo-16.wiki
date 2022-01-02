@@ -6,5 +6,13 @@ A weed is fundamentally any plant that develops in a spot where it is not requir
 
 # NEED STATEMENT
 A local farmer is in need of a machine which can help him in increasing his crop production by clearing weeds near his crops.
-|sl.no|project name|electrical component|mechanical components|mechanism |
-|-----|-----------|-------------------|--------------------|---------|
+|sl.no|project name|electrical component|mechanical components|mechanism |links|
+|-----|-----------|-------------------|--------------------|---------|-----|
+|1|Weed control machine|Hydraulic motor,gearbox,rotor weeder,tiltmeter GPS antenna|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
+
+
+# MORE INFORMATION 
+## 1.WEED CONTROL MACHINE
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_gBSjbdIMZNo1Bi9maSQLjXR1BBRPCQO1mA&usqp=CAU)
