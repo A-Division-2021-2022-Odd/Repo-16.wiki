@@ -5,4 +5,6 @@ A weed is fundamentally any plant that develops in a spot where it is not requir
 
 
 # NEED STATEMENT
-A local farmer is facing many difficulties in controling his 
+A local farmer is in need of a machine which can help him in increasing his crop production by clearing weeds near his crops.
+|sl.no|project name|electrical component|mechanical components|mechanism |
+|-----|-----------|-------------------|--------------------|---------|
