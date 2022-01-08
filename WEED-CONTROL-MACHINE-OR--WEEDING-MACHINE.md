@@ -54,3 +54,11 @@ A local farmer is in need of a machine which can help him in increasing his crop
 * High drudgery and stress on labour (bending all the times to remove weeds).
 * It is difficult for the manual labourers  if the soil surface is not moist and loose.
 * Manual weeding is costly if the wages are high.
+
+MORPHOLOGICAL CHART
+|SL.NO|FUNCTION|OPTION1|OPTION2|OPTION3|OPTION4|
+|-----|-------|-------|-------|-------|-------|
+|1|WHEELS|-|-|-|-|
+|2|BLADES|-|-|-|-|
+|3|SENSORS|-|-|-|-|
+|4|BODY MATERIAL|-|-|-|-|
