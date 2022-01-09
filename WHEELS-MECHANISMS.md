@@ -1,6 +1,7 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtahmVHNfsfCWhoJn9o75g2__z7CeZEMlG-Q&usqp=CAU)
 
 The DC Motor connected at first the horizontal motion of the spur gear which is connected to the axel of the motor rotates the other gear which is connected via shaft and later the horizontal rotation is converted to vertical motion via other gears and later the wheels connected to the axel of gears finally rotate.
+
 ![](https://lh3.googleusercontent.com/af2yhrBB0uPIrCEBFimZvFWll0U4YruQb-Ve197Y7YU_4fEHaHnbNLA1CCjkN1L-dk6DAhnBRXFgRKMTogEpruU_tXusE38XTmFwovMZBu8o9ATUBxEXvgEobxLExiFuooBJO5-aOQdaPwJUPqJa-gyMnLLTcpolWGACiNKIVu3wifrQDHAeX3mtQ5tsfU1k5aEpC3PXwQK2X6MOjCcfxnbKV3NpmhdikBHHFv7kMeWRw6OE825n103Eba-Jxo6Vg_ZPwI7wvG4x_mkCX4YOuZrtJr7tqf7uNePl8bf9jfPU1owazTq060OIfAc596ZRKOWzlnQyl7xKWS_VcgjDyhGPUNskQRg6ad2G3498987CQzG_0gq61D5EIc7R0mtmgBvGEmQ1VLGz74BmLz6U0f8Ehxr_z2b9-Ztx1W_DTgDHYwKVASDgkqb-iOX_r5-6EIgxm1XDhtoazkLr5t-3MhbhhLE-1Q1ADT0Dg4x783Xl_GYl5RRimosFUTEVfzBhEqXFnD4CgKRXTqujQ3uXd3Zu_T55bRYk0sfTex3kZiPh1SfKzORK5rl6DW-grkuovXY_1Jd0pDMNfzfEQIPBuSmBLiXrnwcSVG7v9FEPwcsegJwdUbCVPva--oJeM0eGYiV5wg5LEqZgmWs146JrlTC8TKce128hL2z2-uu4FuuDQ7d-0CJPcfcFR5J4E-tRPf_TcxIgEX2wu8OdzZVf2hI=w300-h168-no?authuser=0)
 
 Here by setting up two DC Motors at the end of same body plate or skid which share equal bottom or base from which the wheels will rotate
