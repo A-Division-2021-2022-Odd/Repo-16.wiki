@@ -1,4 +1,4 @@
-## MORPHOLOGICAL CHART
+
 |SL.NO|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |-----|--------|-------|-------|-------|-------|
 |1|WHEELS|(![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGszy1Xxi46OqtWxLLDR9WsJzIyHKjVL6L7A&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPB_awTto1xTotdtmqlIcNegwZz4qqEUWQ_g&usqp=CA)|(![](https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B07TWKW2QG&Format=_SL500_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=robotics-shop-20)|
