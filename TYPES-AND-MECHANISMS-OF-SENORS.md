@@ -1,3 +1,4 @@
+Problem defination : Need to create an weed cutting bot using sensors, blades, solar panels, etc.. So that it can reduce the human efforts.
 ## # TYPES OF SENORS THAT CAN BE USED IN WEED CUTTING BOT
 
 # 1.INFRARED SENSORS.
