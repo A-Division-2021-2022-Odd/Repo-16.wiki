@@ -52,8 +52,11 @@ A local farmer is in need of a machine which can help him in increasing his crop
 # Limitations of Hand weeding
 * Labour intensive and time consuming.
 * High drudgery and stress on labour (bending all the times to remove weeds).
-* It is difficult for the manual labourers  if the soil surface is not moist and loose.
+* It is difficult for the manual labors  if the soil surface is not moist and loose.
 * Manual weeding is costly if the wages are high.
+
+## PROBLEM DEFINATION
+Design an agri bot which is user friendly and should work semi-automatically and should also have safety features. The bot should  cover at least 10mts in less than 4minutes and also it should show the notification on completion of the work and also during the discharge of the battery. The machine should be controlled by a software.  The size of the machine should be 2ft*2ft*2ft and also the cost of the machine should not cross more than 6000. The machine should have sharp blades which can also be replaced when required. The bot should work at least 3 - 4 hours on a single charge and also note that the weight of the machine do not cross 3kg. The bot should be ready for the delivery within 2 months. 
 
 ## MORPHOLOGICAL CHART
 |SL.NO|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
