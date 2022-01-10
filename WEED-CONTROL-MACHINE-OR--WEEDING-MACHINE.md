@@ -6,9 +6,18 @@ A weed is fundamentally any plant that develops in a spot where it is not requir
 
 # NEED STATEMENT
 ARK Argi-Tech Ltd is developing a low cost Bot to overcome the labour challenges faced by farmers. The Bot is expected to do the basic task like watering, plucking flowers and fruits, spraying fertilizers and pesticides etc.
-|sl.no|project name|electrical component|mechanical components|mechanism |links|
-|-----|-----------|-------------------|--------------------|---------|-----|
-|1|Weed control machine|Hydraulic motor,gearbox,rotor weeder,tiltmeter GPS antenna etc.|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
+|sl.no|project name|electrical component|mechanical components|links|
+|-----|-----------|-------------------|--------------------|-----|
+|1|Weed cutting machine|-|-|-|
+|2|-|IR sensors|-|-|
+|3|-|-|Wheels|-|
+|4|-|-|Blades|-|
+|5|-|Arduino Board|-|-|
+|6|-|-|Hydraulics|-|
+|7|-|Gps Antenna|-|-|
+|8|-|-|Screws|-|
+|9|-|Motors|-|-|
+|10|-|Acryllic sheets|-|
 
 
 # MORE INFORMATION:
