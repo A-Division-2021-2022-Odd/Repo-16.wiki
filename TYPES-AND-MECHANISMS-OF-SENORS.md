@@ -45,5 +45,5 @@ SOME UNIQUE FEATURES OF LIDAR SENSORS
 
 
 ## Weed cutting machine prototype :
-The weeding machine is designed using the acrylic sheet for the body structure. It has two IR sensors with which it can detect the obstacles. The bot is has a Arduino board in which all the information is stored. The bot has a garden fork which is used to scrape all the weeds .The bot is fitted with 360 degree rotating wheels so that it can turn in all the directions.
+The weeding machine is designed using the acrylic sheet for the body structure. It has two IR sensors with which it can detect the obstacles. The bot  has a Arduino board in which all the information is stored. The bot has a garden fork which is used to scrape all the weeds .The bot is fitted with 360 degree rotating wheels so that it can turn in all the directions.
 
