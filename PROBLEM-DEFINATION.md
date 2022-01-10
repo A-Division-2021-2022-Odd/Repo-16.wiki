@@ -38,5 +38,5 @@ Step 1: Prepare a list of design functions
 |-----|---------|  
 |1| The machine should give notification on work completion |
 |2| The machine should give some alert sound when battery level is low |
-|3| The speed of the machine should 10meters per 5 minute
-|4| Accept user input
+|3| The speed of the machine should 10meters per 5 minute |
+|4| Accept user input |
