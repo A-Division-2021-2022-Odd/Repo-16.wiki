@@ -1,6 +1,6 @@
 # TEAM INFORMATION
 ***
-|Sl.no|Student name|Student USN|Roll.no|Branch|
+|Sl.no| Student name |Student USN |Roll.no |Branch|
 |-----|------------|-----------|-------|------|
 |1.|Prasanna Mahalingpur|01FE21BME015|140|MECHANICAL|
 |2.|Puttaraj Chakrasali|01FE21BME010|135|MECHANICAL|
@@ -15,11 +15,19 @@ A weed is fundamentally any plant that develops in a spot where it is not requir
 # Pertinent Information Gathering
 
 # NEED STATEMENT
-ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labour challenges faced by farmers. The Bot is expected to do the basic task like watering, plucking flowers and fruits, spraying fertilizers and pesticides etc.
-|sl.no|project name|electrical component|mechanical components|links|
+ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labor challenges faced by farmers. The Bot is expected to do the basic task like watering, plucking flowers and fruits, spraying fertilizers and pesticides etc.
+|sl.no| project name |electrical component |mechanical components | links |
 |-----|-----------|-------------------|--------------------|-----|
-|1|Weed cutting machine|IR Sensors,Arduino board,GPS antenna,Motors,Acrylic sheets|Wheels,Blades,Hydraulics,Screws|https://core.ac.uk/download/pdf/224978205.pdf|
-|2|
+|1| Agri bot(Weed cutting machine)|-|-|-|
+|2| - | motors |-|-|
+|3| - | - | wheels |-|
+|4| -|IR Sensors |-|-|
+|5| -|-|Blades|-|
+|6|-|Arduino Board|-|-|
+|7|-|-|Hydraulics|-|
+|8|-|GPS Antenna |-|-|
+|9|-|-|Screws |-|
+|10|-|-|Acrylic sheets|-|
 
 
 # MORE INFORMATION:
@@ -54,15 +62,15 @@ ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labour challenges
 ***
 
 # Advantages of Machine weeding
-* Maitains yields.
+* Maintains yields.
 * Maintains or reduces cost of weed control.
-* Aerates soil,stimulates crop growth.
+* Aerates soil, stimulates crop growth.
 * Reduces pollutions.
 * Breaks soil crust.
 
 # Limitations of Hand weeding
-* Labour intensive and time consuming.
-* High drudgery and stress on labour (bending all the times to remove weeds).
+* Labor intensive and time consuming.
+* High drudgery and stress on labor (bending all the times to remove weeds).
 * It is difficult for the manual labors  if the soil surface is not moist and loose.
 * Manual weeding is costly if the wages are high.
 
