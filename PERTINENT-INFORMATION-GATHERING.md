@@ -19,19 +19,30 @@ ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labor challenges 
 |sl.no| project name |electrical component |mechanical components | links |
 |-----|-----------|-------------------|--------------------|-----|
 |1| Agri bot(Weed cutting machine)|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
-|2| - | motors |-|-|
+|2| - | motors
+|-|-|the power unit of bot generating motion| 
+ |-|-|  ![](https://science4fun.info/wp-content/uploads/2019/04/DC-motor.jpg)
 |3| - | - | wheels |-|
-|4| -|IR Sensors |-|-|
+|4| -|IR Sensors
+|-|-|Infrared sensors used to detect motion of the bot
+ |-|-|  ![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)
 |5| -|-|Blades|-|
-|6|-|Arduino Board|-|-|
+|6|-|Arduino Board
+|-|-|  ![](https://cdn.shopify.com/s/files/1/0506/1689/3647/products/A000066_03.front_970c6014-61ab-4226-a20f-14cc6d8d682c_1200x900.jpg?v=1629816078)
+|-|-|  An electric board acting as a microcontroller in regulating the actions of the bot.|
 |7|-|-|Hydraulics|-|
-|8|-|GPS Antenna |-|-|
-|9|-|-|Screws |-|
-|10|-|-|Acrylic sheets|-|
+|8|-|GPS Antenna
+|-|-| A device with GPS connectivity helps in navigating the bot
+ |-|-|  ![](https://5.imimg.com/data5/GB/SN/MY-9380557/gps-antenna-1575-42-mhz-500x500.jpg)
+|9|-|-|Screws |
+|-|-|-|A mechanical component helping in joints and fixtures
+|-|-|-| ![](https://5.imimg.com/data5/CE/OJ/MY-24839844/tiller-phalla-bolts-500x500.jpg)|
+|10|-|Acrylic sheets|
+|-|-|    ![](https://5.imimg.com/data5/SELLER/Default/2020/10/NI/YR/IW/3471501/acrylic-sheets-500x500.jpg)                                                                         
 
 
 # MORE INFORMATION:
- 
+   
 ## 1. WEED CONTROL MACHINE
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
 
