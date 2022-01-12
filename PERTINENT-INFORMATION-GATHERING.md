@@ -74,13 +74,3 @@ ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labor challenges 
 * It is difficult for the manual labors  if the soil surface is not moist and loose.
 * Manual weeding is costly if the wages are high.
 
-## PROBLEM DEFINATION
-Design an agri bot which is user friendly and should work semi-automatically and should also have safety features. The bot should  cover at least 10mts in less than 4minutes and also it should show the notification on completion of the work and also during the discharge of the battery. The machine should be controlled by a software.  The size of the machine should be 2ft*2ft*2ft and also the cost of the machine should not cross more than 6000. The machine should have sharp blades which can also be replaced when required. The bot should work at least 3 - 4 hours on a single charge and also note that the weight of the machine do not cross 3kg. The bot should be ready for the delivery within 2 months. 
-
-## MORPHOLOGICAL CHART
-|SL.NO|FUNCTION|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
-|-----|-------|-------|-------|-------|-------|
-|1|WHEELS|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGszy1Xxi46OqtWxLLDR9WsJzIyHKjVL6L7A&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPB_awTto1xTotdtmqlIcNegwZz4qqEUWQ_g&usqp=CAU)|![](https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=B07TWKW2QG&Format=_SL500_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=robotics-shop-20)
-|2|BLADES|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX-7xZRnq9dzyMkHJDGKRIhmwsomSme7geXA&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiKZMgimf-YTpxrSQQMB-Rhcjnmgk1QzElUA&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFiNvMgNI0iC6crQAGlyOyYkh5XAuTgXt5kg&usqp=CAU)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJCdymP53tkaJkNslIQl3Ik6NOb45DiCYbeQ&usqp=CAU)
-|3|SENSORS|![ULTRASONIC SENSORS](https://osoyoo.com/wp-content/uploads/2018/09/hc-sr04.png)|![IR SENSORS](https://5.imimg.com/data5/QH/MZ/FF/SELLER-43948449/ir-infrared-obstacle-avoidance-sensor-module-for-arduino-500x500.jpg)|![LIDAR SENSOR](https://www.sentech.nl/app/uploads/2018/12/180116-sentech-template-twitter-1200x600-nieuws-lidar.png)
-|4|BODY MATERIAL|![PLYWOOD](https://www.ubuy.co.in/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvNTEtSmxuVTE0WUwuX0FDX1NMMTAwMF8uanBn.jpg)|![ACRYLIC SHEET](https://5.imimg.com/data5/SELLER/Default/2020/10/NI/YR/IW/3471501/acrylic-sheets-500x500.jpg)|![METALLIC BOX](https://i5.walmartimages.com/asr/bd973272-2b24-4c88-a931-42e05235e315.74dc4f90de77db5498b7e7166b6ec575.jpeg)|![FOAM SHEET](https://5.imimg.com/data5/NY/PY/MY-21084087/foam-board-500x500.jpg)|
