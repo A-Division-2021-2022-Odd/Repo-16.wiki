@@ -56,10 +56,17 @@ Arduino is an open source electronics platform based on easy to use hardware and
 
 A GPS Antenna is a device designed to receive and amplify the radio signals transmitted on specific frequencies from GNSS satellites and convert them to an electronic signal for use by a GNSS or GPS receiver. The output of GNSS or GPS antenna is fed into a GNSS or GPS receiver to compute the position. GPS Antenna here helps in detecting the position of weeds.
 
+5.Wheels
+
+![](https://rukminim1.flixcart.com/image/312/312/k48rwcw0/electronic-hobby-kit/s/b/e/bo-wheel-4-pcs-rubber-wheel-of-robotics-vehicles-for-bo-motor-original-imafn6ce9czmjhkc.jpeg?q=70)
+
+Wheels play their role in locomotion which work at all terrains and all temperatures and are smooth at work.
+
+6.
 
 ## 1. WEED CONTROL MACHINE
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
-
+ 
 ### fig.1.1:typical weed control robot
 
 
