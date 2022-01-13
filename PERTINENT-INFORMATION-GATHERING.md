@@ -19,30 +19,44 @@ ARK Agri-Tech Ltd is developing a low cost Bot to overcome the labor challenges 
 |sl.no| project name |electrical component |mechanical components | links |
 |-----|-----------|-------------------|--------------------|-----|
 |1| Agri bot(Weed cutting machine)|-|-|https://core.ac.uk/download/pdf/224978205.pdf|
-|2| - | motors
-|-|-|the power unit of bot generating motion| 
- |-|-|  ![](https://science4fun.info/wp-content/uploads/2019/04/DC-motor.jpg)
+|2| - | motors|
 |3| - | - | wheels |-|
-|4| -|IR Sensors
-|-|-|Infrared sensors used to detect motion of the bot
- |-|-|  ![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)
-|5| -|-|Blades|-|
-|6|-|Arduino Board
-|-|-|  ![](https://cdn.shopify.com/s/files/1/0506/1689/3647/products/A000066_03.front_970c6014-61ab-4226-a20f-14cc6d8d682c_1200x900.jpg?v=1629816078)
-|-|-|  An electric board acting as a microcontroller in regulating the actions of the bot.|
+|4|-|IR Sensors|
+|5|-|-|Blades|-|
+|6|-|Arduino Board|
 |7|-|-|Hydraulics|-|
-|8|-|GPS Antenna
-|-|-| A device with GPS connectivity helps in navigating the bot
- |-|-|  ![](https://5.imimg.com/data5/GB/SN/MY-9380557/gps-antenna-1575-42-mhz-500x500.jpg)
+|8|-|GPS Antenna|
 |9|-|-|Screws |
-|-|-|-|A mechanical component helping in joints and fixtures
-|-|-|-| ![](https://5.imimg.com/data5/CE/OJ/MY-24839844/tiller-phalla-bolts-500x500.jpg)|
-|10|-|Acrylic sheets|
-|-|-|    ![](https://5.imimg.com/data5/SELLER/Default/2020/10/NI/YR/IW/3471501/acrylic-sheets-500x500.jpg)                                                                         
+|10|-|Acrylic sheets|                                                                         
 
 
 # MORE INFORMATION:
-   
+
+1. Motor
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZr-2O646jn3uQ7j5ZBqybK8AxbqE7x6aI3g&usqp=CAU)
+
+Electric motor is an electric machine which converts electrical energy into mechanical energy. Force is generated in the motor through the interaction between a magnetic field and a winding AC or DC current. This is the component responsible for generation of motion of the bot.
+
+2. IR Sensors
+
+![](https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg)
+
+An Infrared sensor (IR) sensor is a radiation sensitive optoelectronic component with spectral sensitivity in the infrared range. These are widely used as motion detectors and in services to switch on lamps or in alarm systems for security purposes.
+
+3. Arduino Board
+
+![](https://cdn.sparkfun.com/assets/9/1/e/4/8/515b4656ce395f8a38000000.png)   
+
+Arduino is an open source electronics platform based on easy to use hardware and software. Arduino boards can read inputs- light on a sensor, finger on a button or a twitter message, and turn it into an output, activating a motor turning on an LED or publishing  something online. It acts as a microcontroller regulating the actions of the bot.
+
+4.GPS Antenna
+
+![](https://5.imimg.com/data5/GB/SN/MY-9380557/gps-antenna-1575-42-mhz-500x500.jpg) 
+
+A GPS Antenna is a device designed to receive and amplify the radio signals transmitted on specific frequencies from GNSS satellites and convert them to an electronic signal for use by a GNSS or GPS receiver. The output of GNSS or GPS antenna is fed into a GNSS or GPS receiver to compute the position. GPS Antenna here helps in detecting the position of weeds.
+
+
 ## 1. WEED CONTROL MACHINE
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
 
