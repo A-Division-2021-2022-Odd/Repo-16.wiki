@@ -66,6 +66,15 @@ Wheels play their role in locomotion which work at all terrains and all temperat
 
 ![](https://5.imimg.com/data5/HE/JT/MY-4054707/brush-cutter-3-teeth-blade-500x500.jpg)
 
+The tool to cut and slash the weeds
+
+7. Screws
+
+![](https://m.media-amazon.com/images/I/41hSwo6VsZL._SY355_.jpg)
+
+A screw helps in joints and fixtures of the components
+
+
 
 
 ## 1. WEED CONTROL MACHINE
