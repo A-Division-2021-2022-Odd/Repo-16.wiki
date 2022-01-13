@@ -62,7 +62,11 @@ A GPS Antenna is a device designed to receive and amplify the radio signals tran
 
 Wheels play their role in locomotion which work at all terrains and all temperatures and are smooth at work.
 
-6.
+6. Blades
+
+![](https://5.imimg.com/data5/HE/JT/MY-4054707/brush-cutter-3-teeth-blade-500x500.jpg)
+
+
 
 ## 1. WEED CONTROL MACHINE
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jOa_O7WepfDR09K4UV20SDsnRCN_8aaWew&usqp=CAU)
